@@ -159,3 +159,24 @@ no MyPrint for exit from recursion
                    template <typename T>
                    void MtPrint(T& element) {
                     std::cout << element << std::cin }
+
+
+//BAD CODE 4
+                    template <typename T>
+                    void print(const T& var){
+                      std::cout<<var<<std::end;
+                   }
+
+                    struct MyClass{
+                      int a;
+                      int b;
+                   }
+
+                    int main(){
+                    MyClass var;
+                     print(var);
+                   }
+
+**Answer**
+
+need a template specialisation for this
