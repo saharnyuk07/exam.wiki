@@ -59,3 +59,81 @@ _int arr[7];_
 * what can you use to read interactive user input?
 
 _std::cin>> ;_
+
+
+//BAD CODE 1
+
+         int a{8},b{8};
+
+         if (a=b){
+
+         std::cout<<"equal"<<std::endl
+
+         }
+
+**Answer:**
+a==b (= is an assignment statement) and don't have ; after endl 
+
+//BAD CODE 2
+
+         {int a{2};}
+         a=4;
+
+**Answer:**
+         it assigns a new value of 4 to the variable a after it has already been initialized with the value of 2
+        
+        int a = 2;
+        a = 4;
+
+//BAD CODE 3
+
+        double x{0.5},y{0.5};
+                if(x==y){
+                    std::cout<<"x is equal to y"<<std::endl;
+                }
+**Answer:**
+ they won't be equal because of double type
+
+        double x{0.5},y{0.5};
+                if(std::abs(x)== abs(y)){
+                    std::cout<<"x is equal to y"<<std::endl;
+                }
+
+
+//BAD CODE 3
+
+        int x{1},y{1};
+        while (x<10){
+           std::cout<<x<<" "<<std::endl;
+           y++;
+        }
+
+**Answer:**
+infinity loop x++
+
+//BAD CODE 4
+
+        int ar[10];
+        for (int i=0;i<=10;i++){
+          ar[i]=i;
+        }
+
+**Answer:**
+i < 10
+
+//BAD CODE 5
+
+        struct mystruct{
+        private:
+          int a;
+          int b;
+        }
+        int main(){
+          mystruct S;
+          S.a=8;
+          S.b=7;
+          return 0;
+        }
+
+**Answer:**
+if members of class are private they can't use un code (delete private)
