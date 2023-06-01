@@ -136,6 +136,7 @@ fstream
 
 * How do you open a file in append mode?
 
+std::ostream filevar ("text.txt", std::ios_base::app)
 
 ## Snippets 3
 
