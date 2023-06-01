@@ -28,6 +28,7 @@ if {} else{};
            a[i] = i;
 
          }
+## QUESTIONS 1
 
 * name at least 5 variable types in c++
 
@@ -60,6 +61,7 @@ _int arr[7];_
 
 _std::cin>> ;_
 
+## Snippet 1 
 
 //BAD CODE 1
 
