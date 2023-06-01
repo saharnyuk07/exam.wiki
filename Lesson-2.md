@@ -83,5 +83,64 @@ If you want to write a function for class you need to initialise it in class and
 In main use this Class.print()
 
 
+## QUESTIONS 2 
 
-        
+* What is a reference?
+
+_Construct that provides an alternative name for an existing object. It allows you to refer to an object using a different name, and any modifications made through the reference are reflected in the original object_
+
+* What is a difference between passing variables to functions by reference and by value?
+
+_passing by reference do not copy a variable in function and can allow to modify the variable in function _
+
+* Why do we want to pass variables to functions by reference rather than by pointer?
+
+_to avoid debugs with pointers, because you need dereferenced using the * operator to access the value they point to_
+
+* If the function accepts pointers (signature int function(int* a)), how do you pass a variable defined as int x to it?
+
+       int x = 5;
+       int result = function(&x);
+
+* Why do we want to use const modifier whenever possible?
+
+_for avoid a change of your variable which haven't to be changed _
+
+* If you have a pointer named p, how do you access a value it points to? What is the name of that process?
+
+       int main() {
+           int x = 5;
+           int* p = &x;  // p points to the address of x
+
+           // Access the value pointed to by p using the dereference operator *
+           int value = *p;
+
+_Dereferencing the pointer allows you to access and manipulate the value stored at the memory location it points to_
+
+* What value is stored in the pointer variable itself?
+
+The value stored in a pointer variable itself is the memory address it holds.
+
+* What can you say about a function that has signature void function()?
+
+this function doesn't return anything 
+
+* What is an auto keyword?
+
+type that allows the compiler to automatically deduce the type of a variable based on its initializer expression
+
+* What is function overloading?
+
+We can write several functions with the same name if them input different types 
+
+* What is a recursive function?
+
+This is a function that calls itself 
+
+* What is the role of a constructor in a class?
+
+to initialize class member variables
+
+* How can we change private member variables of a class?
+
+we can write a function set() which allow to change it        
