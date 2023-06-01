@@ -143,4 +143,77 @@ to initialize class member variables
 
 * How can we change private member variables of a class?
 
-we can write a function set() which allow to change it        
+we can write a function set() which allow to change it     
+
+
+## Snippet 2
+
+Snippet 1:
+
+//BAD CODE 1
+       void add_two(int* a){
+           a=a+2;
+       }
+       int main(){
+           int var{0};
+           add_two(&var);
+           std::cout<<var<<std::endl;
+           return 0;
+       }   
+
+**Answer**
+
+       *a=*a+2;
+
+Snippet 2:
+
+//BAD CODE 2
+           void swap(int a, int b){
+              int temp{a};
+              a=b;
+              b=a; 
+           }
+           int main(){
+              int var1{8}, var2{9};
+              swap(var1,var2);
+              std::cout<<var1<<" "<<var2<<std::endl;
+              return 0;
+           }
+
+**Answer**
+
+       swap(int& a, int& b)
+
+
+Snippet 3:
+
+//BAD CODE 3
+       class CMyClass{
+           int a;
+           CMyClass(int x):a(x){};
+       }
+       
+       int main(){
+          CMyClass c(7);
+          std::cout<<"this won't work"<<std::endl;
+          return 0;
+       }
+
+**Answer**
+public on class
+
+Snippet 4:
+
+//BAD CODE 4
+
+          int main(){
+          int x=4;
+          int& y;
+          
+          ......
+          }
+
+**Answer**
+You can't initialize reference without value in which it will be point
+
+       int& y = x;
