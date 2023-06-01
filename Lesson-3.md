@@ -140,32 +140,33 @@ fstream
 ## Snippets 3
 
 //BAD CODE 1
-       CCoords CCoords::operator+(const int& b) {
+
+            CCoords CCoords::operator+(const int& b) {
                CCoords result;
                result.x = x + b;
                result.y = y + b;
                return result;
            }
-        int main(){
-           CCoords c;
-           c.x=0;c.y=3;
-           auto cc=2+c;
-       }
+            int main(){
+            CCoords c;
+            c.x=0;c.y=3;
+            auto cc=2+c;
+           }
 
 **Answer**
-
 
 
 Snippet 2
 
 //BAD CODE 2
+
             class MyClass{
              int x;
              MyClass():x(0){};
            }
             std::ostream& operator<<(std::ostream& os, const MyClass& m){
-               os<<m.x<<std::endl;
-               return os;
+            os<<m.x<<std::endl;
+            return os;
            };
             int main(){
                MyClass m;
