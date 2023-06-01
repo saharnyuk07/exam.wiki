@@ -2,7 +2,15 @@
 
 ## Compiling 
 
+create mew file
        g++ -o hello.x hello.o
+
+To avoid multiple inclusions, we need header guards 
+
+       #ifndef HELLO_F
+       #define HELLO_F
+        void hello();
+       #endif
 
 This pragma command is not in the language standard and only exists if compilers implemented it.
 
