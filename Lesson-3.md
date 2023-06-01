@@ -155,6 +155,7 @@ fstream
 
 **Answer**
 
+auto cc=2+c no way, only c+2 because we have only this operator
 
 Snippet 2
 
