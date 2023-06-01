@@ -97,14 +97,101 @@ define variables use for accessing the files: **std::ofstream** for output and *
 
 ## QUESTIONS 3
 * How do you create an object file with g++?
+
+g++ -c hello.x hello.o
+
 * Why can't you just have eveything in one file?
 * What is the purpose of a "header guard"?
+
+To avoid multiple inclusions in header file 
+
 * What does -IFOLDER_NAME mean when passed to g++?
+
+is used to specify an additional directory to be included in the search path for header files
+
 * Do tabs matter in a Makefile?
+
+Yes
+
 * What does $@ mean in a Makefile?
+
+name of current target
+
 * What does $^ mean in a Makefile?
+
+name of all the prerequisites
+ 
 * How to use make with a makefile that is not named Makefile?
+
+make -f MyMakefile
+
 * What does it mean if a function is a friend of a class?
+
+it can use private or protected members of this class
+
 * Why should non-class member operators be friends of classes?
 * Which header do you need to include to work with files?
+
+fstream
+
 * How do you open a file in append mode?
+
+
+## Snippets 3
+
+//BAD CODE 1
+       CCoords CCoords::operator+(const int& b) {
+               CCoords result;
+               result.x = x + b;
+               result.y = y + b;
+               return result;
+           }
+        int main(){
+           CCoords c;
+           c.x=0;c.y=3;
+           auto cc=2+c;
+       }
+
+**Answer**
+
+
+
+Snippet 2
+
+//BAD CODE 2
+            class MyClass{
+             int x;
+             MyClass():x(0){};
+           }
+            std::ostream& operator<<(std::ostream& os, const MyClass& m){
+               os<<m.x<<std::endl;
+               return os;
+           };
+            int main(){
+               MyClass m;
+               std::cout<<m<<std::endl;
+           }
+
+**Answer**
+
+not include in class and no friend 
+
+        std::ostream& operator<<(std::ostream& os, const MyClass& m)
+
+Snippet 3:
+
+//BAD CODE 3
+
+         int result;
+         for(int i=0;i<N;i++){
+           result=calculate_result();//valid function defined somewhere else
+           std::ofstream filevar("results.txt");
+           filevar<<result<<std::endl;
+           filvar.close();
+        }
+
+**Answer**
+
+will override file 
+
+       std::ostream filevar("text.txt", std::ios_base::app);
