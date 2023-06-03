@@ -118,3 +118,57 @@ is a feature of OOP when a pointer to a derived class is type-compatible with a 
 if you do not override a function a base will be called
 
 If the destructor is not virtual, and a derived class object is destroyed through a base class pointer without a virtual destructor, it can lead to undefined behavior. In this case, the base class destructor will be called but not the derived class destructor, potentially causing memory leaks or incorrect destruction.
+
+
+## Snippets 6
+
+//BAD CODE 1
+
+                            class Shape{
+                            public:
+                            virtual void print()=0;
+                            virtual ~Shape(){};
+                            }
+
+                            class Circle: public Shape{
+                            double r;
+                            void print() override {std::cout<<r<<std::endl};
+                            }
+
+                            int main(){
+                            Shape s;
+                            Circle c; 
+                            }
+
+**Answer**
+
+The class Shape is declared as an abstract class because it has a pure virtual function print() = 0. Abstract classes cannot be instantiated directly.
+
+The member variable r in the Circle class was missing its access specifier. It should be made public so that it can be accessed in the print() function.
+
+
+//BAD CODE 2
+
+                            class Shape{
+                            public:
+                            virtual void print(){};
+                            ~Shape(){};
+                            }
+
+                            class Polygon: public Shape{
+                            double* v;
+                            void print() override {std::cout<<"hi"<<std::endl};
+                            Polygon(const int&N){v=new double[N];};
+                            ~Polygon(){delete[] v;};
+                            }
+
+                            int main(){
+                            Shape* s = new Circle(7);
+                            s.print();
+                            }
+
+**Answer**
+
+use the arrow operator (->) instead of the dot operator (.) because it's a pointer to an object
+
+forget to delete the dynamically allocated Shape object at the end of main(), and do deconstructed virtual
