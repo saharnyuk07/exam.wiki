@@ -125,11 +125,15 @@ move constructor will be called. Notice, how the above case doesn't call an assi
 
 does.
 
-Class A, B
-Copy constructor when C = A, A is not deleted
-Assignment operator when B = A, B is deleted
-Move contractor when C = A, A is deleted
-Move assignment operator B = A, B old is deleted and A is deleted
+**Class A, B**
+
+**Copy constructor when C = A, A is not deleted**
+
+**Assignment operator when B = A, B is deleted**
+
+**Move contractor when C = A, A is deleted**
+
+**Move assignment operator B = A, B old is deleted and A is deleted**
 
 
 ## Questions 5
