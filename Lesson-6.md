@@ -39,6 +39,61 @@ Note: private members of the base class are inaccessible to the derived class.
          // z is not accessible from CPrivateDerived
        };
 
+## Polymorphism: virtual functions
+
+One of the key features of class inheritance is that a pointer to a derived class is type-compatible with a pointer to its base class. This is called runtime or dynamic polymorhism and is one of the key features of the object oriented design. 
+
+Instead of overloading the functions (happens at compile time), you can override them. This requires a virtual keyword.
+
+A class that declares or inherits a virtual function is called a polymorphic class.
+
+                            #include <iostream>
+
+                            class Polygon {
+                            protected:
+                                int width, height;
+                            public:
+                                void set_values (int a, int b)
+                                { width=a; height=b; }
+                                virtual int area (){ 
+                                    return 0; 
+                                }
+                            //  virtual int area ()=0;//makes the class abstract, then you can't have an object of it
+                                
+                            };
+
+                            class Rectangle: public Polygon {
+                            public:
+                                //override helps compiler and makes sure you don't type anything wrong
+                                int area() override{ 
+                                    return width * height;
+                                }
+                            };
+
+                            class Triangle: public Polygon {
+                            public:
+                                int area() override{ 
+                                    return (width * height / 2); 
+                                }
+                            };
+
+                            int main () {
+                            Rectangle rect;
+                            Triangle trgl;
+                            Polygon poly;
+                            Polygon * ppoly1 = &rect;
+                            Polygon * ppoly2 = &trgl;
+                            Polygon * ppoly3 = &poly;
+                            ppoly1->set_values (4,5);
+                            ppoly2->set_values (4,5);
+                            ppoly3->set_values (4,5);
+                            std::cout << ppoly1->area() << std::endl;
+                            std::cout << ppoly2->area() << std::endl;
+                            std::cout << ppoly3->area() << std::endl;
+                            return 0;
+                            }
+
+If a class has a pure virtual function (declared with =0), then it's an "abstract class" and you cannot have an object of it. It's used for interface only purposes. Virtual functions must be overriden in derived classes, otherwise they become abstract too.
 
 ## Questions 6
 
@@ -47,6 +102,19 @@ Note: private members of the base class are inaccessible to the derived class.
 is a member of a class that is accessible within the class itself and by its derived classes
 
 * what are virtual functions?
+
+is a member function of a base class that is declared with the virtual keyword. It is intended to be overridden by derived classes to provide their specific implementation of the function.
+
 * what is an abstract class?
+
+If a class has a pure virtual function (declared with =0), then it's an "abstract class" and you cannot have an object of it. It's used for interface only purposes. Virtual functions must be overriden in derived classes, otherwise they become abstract too.
+
 * explain dynamic (runtime) polymorphism
+
+is a feature of OOP when a pointer to a derived class is type-compatible with a pointer to its base class
+
 * why destructors should be made virtual?
+
+if you do not override a function a base will be called
+
+If the destructor is not virtual, and a derived class object is destroyed through a base class pointer without a virtual destructor, it can lead to undefined behavior. In this case, the base class destructor will be called but not the derived class destructor, potentially causing memory leaks or incorrect destruction.
