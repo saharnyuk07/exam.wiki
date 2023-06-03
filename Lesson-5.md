@@ -49,7 +49,7 @@ A general rule is that, if you are having pointers in your class and need a dest
 If you want to:  Class A, B
 B = A (and here you want to assignment to B value A) _- overload assignment operator_ or C = A (and here you want a copy of A, not A) - _copy contractor_
 
-ASSIGMENT OPERATOR:
+## ASSIGMENT OPERATOR:
           
            template <typename T>
         CMyClass<T>& CMyClass<T>::operator=(const CMyClass<T>& p){
@@ -74,7 +74,7 @@ ASSIGMENT OPERATOR:
         return *this;
        };
 
-COPY CONSTRUCTOR
+## COPY CONSTRUCTOR
 
               template<typename T> 
         CMyClass<T>::CMyClass ( const CMyClass<T>& p ) {
@@ -96,6 +96,10 @@ COPY CONSTRUCTOR
        }//copy constructor 
        
 Sometimes you mihgt want to "move" your object instead of copying it (for example, if the object was temporary). There is std::move that does that for standard objects and can also do that for you if you create a _move constructor_ and move _assignment operator_.
+
+C = A and delete A
+
+## Move contractor: 
 
            template<typename T> 
            CMyClass<T>::CMyClass ( CMyClass<T> && p ) {
@@ -121,6 +125,11 @@ move constructor will be called. Notice, how the above case doesn't call an assi
 
 does.
 
+Class A, B
+Copy constructor when C = A, A is not deleted
+Assignment operator when B = A, B is deleted
+Move contractor when C = A, A is deleted
+Move assignment operator B = A, B old is deleted and A is deleted
 
 
 ## Questions 5
