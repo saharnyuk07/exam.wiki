@@ -49,19 +49,102 @@ A general rule is that, if you are having pointers in your class and need a dest
 If you want to:  Class A, B
 B = A (and here you want to assignment to B value A) _- overload assignment operator_ or C = A (and here you want a copy of A, not A) - _copy contractor_
 
-       INSIDE CLASS for copy constructor:
-       template <typename T>
-       MyClass (MyClass<T> const& a): size_(a.size), data_(new int[size_]){
+ASSIGMENT OPERATOR:
+          
+           template <typename T>
+        CMyClass<T>& CMyClass<T>::operator=(const CMyClass<T>& p){
+       //first check for self-assignment
+        if (this != &p) { 
+       //copy non-dynamic variables
+       	size=p.size;
+       //free memory of existing dynamic variables
+       	if (data != nullptr){
+       		delete[] data;
+       		data=nullptr;
+           }	
+       //create and copy dynamic variables
+       	if(p.data==nullptr){data=nullptr;}
+	        else{
+	       	data = new T[size];
+       		for(int i=0;i<size;i++){
+	       		data[i]=p.data[i];
+               };
+       	}//else	
+       }//of cheking for self-assignement
+        return *this;
+       };
+
+COPY CONSTRUCTOR
+
+              template<typename T> 
+        CMyClass<T>::CMyClass ( const CMyClass<T>& p ) {
        //first check for self-assignment
         if (this != &p) {
-       for (int i = 0; i < size_; i++ ){
-          data_[i] = a.data_[I]; 
-          }}
-
-       INSIDE CLASS for assignment operator: 
-       template <typename T>    
-       MyClass& operator= (MyClass<T> const& a)
-
-
+       //copy non-dynamic variables
+       	size=p.size;
+       //create and copy dynamic variables
+       	if(p.data==nullptr){data=nullptr;}
+       	else{
+       		data = new T[size];
+       		for(int i=0;i<size;i++){
+       			data[i]=p.data[i];
+               };
+       	}//else
+       	
+       }//of cheking for self-assignement
+           
+       }//copy constructor 
        
-Sometimes you mihgt want to "move" your object instead of copying it (for example, if the object was temporary). There is std::move that does that for standard objects and can also do that for you if you create a move constructor and move assignment operator.
+Sometimes you mihgt want to "move" your object instead of copying it (for example, if the object was temporary). There is std::move that does that for standard objects and can also do that for you if you create a _move constructor_ and move _assignment operator_.
+
+           template<typename T> 
+           CMyClass<T>::CMyClass ( CMyClass<T> && p ) {
+          //first check for self-assignment
+           if (this != &p) {
+          //copy non-dynamic variables
+          	size=p.size;
+              p.size=0;
+          //create and copy dynamic variables
+              data=p.data;
+              p.data=nullptr;
+          }//of checking for self-assignment
+    
+          }
+
+Now if you do
+
+           auto obj5=std::move(obj3); 
+
+move constructor will be called. Notice, how the above case doesn't call an assignment operator. However,
+
+           obj5=std::move(obj2);
+
+does.
+
+
+
+## Questions 5
+
+* how do you allocate a dynamic array in C++?
+
+by new [] and learn the code at the start of page
+
+* whats the difference between delete and delete[]?
+
+use delete then use new, and use new [] then use delete []
+
+* when do you need to overload assignment operator for your class?
+
+In cases then you want to assignment some value to existing value. Class A, B; B = A;
+
+* when do you need to create a copy constructor for your class?
+
+In cases then you want to get a copy of value to new value. Class A, B; class C = A;
+
+* when do you need to create a move constructor for your class?
+
+In case then you want to move all you old value to another new value (example, then you had a temporary value)
+
+* what should you do if your class allocates resources, but you are sure you will never need a copy constructor?
+
+You need to delete copy constructer,  CMyClass ( const CMyClass<T>& p ) = delete
