@@ -120,6 +120,24 @@ SumPy
 
 * **What are decorators? Write an example (minor syntax errors are ok here)**
 
+Decorators are functions used to modify other functions, that is allowing the user to add new functionality to an existing object without modifying its structure.
+
+             def change_sign(func):
+                def wrapper(*args, **kwargs):
+                    return -func(*args, **kwargs)
+                return wrapper
+            
+            @change_sign
+             def my_f(x):
+                return 7*x
+            
+            @change_sign
+             def product(x,y):
+                return x*y
+            
+             print(my_f(x))
+             print(product(x,y))
+
 * **Name two ways of calling c++ code from python.**
 
 * **What is pandas? Name at least 5 functions from that package.**
