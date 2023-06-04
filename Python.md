@@ -24,6 +24,8 @@ In Python, dynamically typed variables refer to variables that can hold values o
 
 * **What's the difference between python and C/C++ integers?**
 
+In C/C++, integers have fixed memory sizes based on the data type (int, long, long long). In Python, integers can dynamically allocate memory to accommodate any size of integer. This allows Python integers to represent a large numbers without explicitly specifying the memory size.
+
 * **Explain the difference between lists, sets and tuples in python.**
 
 lists can be changed and can have dublicates,set can be changed and can't have dublicates, tuples can't be changed and can have duplicates 
@@ -120,7 +122,7 @@ SumPy
 
 * **What are decorators? Write an example (minor syntax errors are ok here)**
 
-Decorators are functions used to modify other functions, that is allowing the user to add new functionality to an existing object without modifying its structure.
+Decorators are functions used to modify other functions, that is allowing the user to add new functionality to an existing object without modifying its structure. We also can use decorators with classes.
 
              def change_sign(func):
                 def wrapper(*args, **kwargs):
@@ -139,6 +141,8 @@ Decorators are functions used to modify other functions, that is allowing the us
              print(product(x,y))
 
 * **Name two ways of calling c++ code from python.**
+
+
 
 * **What is pandas? Name at least 5 functions from that package.**
 
