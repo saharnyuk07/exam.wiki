@@ -98,6 +98,7 @@ you don't need to write many functions/classes to different types on input
 
 * why do people usually put definitions of templated functions directly into .hpp files?
 
+Because compiler needs to see the full template definition whenever the template is used with specific types
 
 * except on types, what else can we template on?
 
@@ -112,9 +113,21 @@ you tell the template what to do on different cases of types if you need
 template which can take various number of parametrs 
 
 * why using push_back for std::vector is a bad idea?
+
+it may need to reallocate and copy the elements to a larger memory block 
+
 * how do you pass data from std::vector to a "C-style" function that needs a pointer?
+
+       void cStyleFunction(int* data, int size) {
+           for (int i = 0; i < size; i++) {
+               std::cout << data[i] << " ";
+           }
+           std::cout << std::endl;
+       }
+
 * why you shouldn't use a "vector of vectors"?
 
+Complex indexing and the elements of the nested vectors are not guaranteed to be stored in contiguous memory locations
 
 ## Snippet 4
 
