@@ -143,7 +143,17 @@ to initialize class member variables or set default values to class members
 
 * How can we change private member variables of a class?
 
-we can write a function set() in within class which allow to change it     
+we can write a function set() in within class which allow to change it   
+
+        class MyClass {
+        private:
+           int privateVar;
+
+        public:
+           void setPrivateVar(int value) {
+               privateVar = value;
+           }
+       };  
 
 
 ## Snippet 2
