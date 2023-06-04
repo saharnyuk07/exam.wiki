@@ -161,6 +161,7 @@ we can write a function set() in within class which allow to change it
 Snippet 1:
 
 //BAD CODE 1
+
        void add_two(int* a){
            a=a+2;
        }
@@ -178,6 +179,7 @@ Snippet 1:
 Snippet 2:
 
 //BAD CODE 2
+
            void swap(int a, int b){
               int temp{a};
               a=b;
@@ -198,6 +200,7 @@ Snippet 2:
 Snippet 3:
 
 //BAD CODE 3
+
        class CMyClass{
            int a;
            CMyClass(int x):a(x){};
