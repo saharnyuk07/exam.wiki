@@ -132,6 +132,7 @@ The elements of the nested vectors are not guaranteed to be stored in contiguous
 ## Snippet 4
 
 //BAD CODE 1
+
                   template <typename T>
                   class CMyClass{
                    T a;
@@ -148,6 +149,7 @@ The elements of the nested vectors are not guaranteed to be stored in contiguous
 CMyClass<T>
 
 //BAD CODE 2
+
                    template <typename T, double S>
                    void add_number(T& var){
                       T=T+S;
