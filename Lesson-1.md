@@ -35,7 +35,7 @@ if {} else{};
 _   int, long int, long long int, short int, float, char, std::string, doudle_
 * what is "int overflow"?
 
-_occurs when the result of an arithmetic operation on integers exceeds the maximum value that can be represented by the data type._
+_occurs when the result of an arithmetic operation on integers exceeds the maximum value which integer can have_
 
 * why using namespace std might not be a good idea?
 
