@@ -38,6 +38,9 @@ _   int, long int, long long int, short int, float, char, std::string, doudle_
 _Integer overflow in C++ occurs when the result of an arithmetic operation on integers exceeds the maximum value that can be represented by the data type._
 
 * why using namespace std might not be a good idea?
+
+std:: helps to understand from which module you use method
+
 * which header do you have to include for the access to std::cout?
 
    _iostream_
