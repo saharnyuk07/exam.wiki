@@ -20,11 +20,11 @@ ease of package management
 
 * **What does it mean that variables are dynamically typed in python?**
 
-In Python, dynamically typed variables refer to variables that can hold values of any data type, and their type can be changed during the execution of the program.
+that they refer to variables that can hold values of any data type, and their type can be changed during the execution of the program.
 
 * **What's the difference between python and C/C++ integers?**
 
-In C/C++, integers have fixed memory sizes based on the data type (int, long, long long). In Python, integers can dynamically allocate memory to accommodate any size of integer. This allows Python integers to represent a large numbers without explicitly specifying the memory size.
+In C/C++, integers have fixed memory sizes based on the data type (int, long, long long). In Python integers can represent a large numbers without explicitly specifying the memory size.
 
 * **Explain the difference between lists, sets and tuples in python.**
 
