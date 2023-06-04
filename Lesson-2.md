@@ -87,7 +87,7 @@ In main use this Class.print()
 
 * What is a reference?
 
-_Construct that provides an alternative name for an existing object. It allows you to refer to an object using a different name, and any modifications made through the reference are reflected in the original object_
+_allows you to refer to an object using a different name, and any modifications made through the reference are reflected in the original object_
 
 * What is a difference between passing variables to functions by reference and by value?
 
