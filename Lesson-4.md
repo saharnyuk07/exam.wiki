@@ -146,7 +146,7 @@ The elements of the nested vectors are not guaranteed to be stored in contiguous
 
 **Answer**
 
-CMyClass<T>
+CMyClass T 
 
 //BAD CODE 2
 
