@@ -2,37 +2,37 @@
 
 Questions 
 
-* How do you create markdown cell in Jupyter? (with keyboard commands)
+* **How do you create markdown cell in Jupyter? (with keyboard commands)**
 
 B + M
 
-* How do you delete a cell in Jupyter (with keyboard command)?
+* **How do you delete a cell in Jupyter (with keyboard command)?**
 
 DD
 
-* How do you add a cell above the current one in Jupyter (with keyboard command)?
+* **How do you add a cell above the current one in Jupyter (with keyboard command)?**
 
 A
 
-* What advantage does conda environment provide over a system-wide installation of python?
+* **What advantage does conda environment provide over a system-wide installation of python?**
 
 
 
-* What does it mean that variables are dynamically typed in python?
+* **What does it mean that variables are dynamically typed in python?**
 
 In Python, dynamically typed variables refer to variables that can hold values of any data type, and their type can be changed during the execution of the program.
 
-* What's the difference between python and C/C++ integers?
+* **What's the difference between python and C/C++ integers?**
 
-* Explain the difference between lists, sets and tuples in python.
+* **Explain the difference between lists, sets and tuples in python.**
 
 lists can be changed and can have dublicates,set can be changed and can't have dublicates, tuples can't be changed and can have duplicates 
 
-* What does negative index mean when accessing list elements?
+* **What does negative index mean when accessing list elements?**
 
 In Python, negative indexing allows you to access elements in a list from the end instead of the beginning
 
-* How do you print the first N elements of a list?
+* **How do you print the first N elements of a list?**
 
 by slicing the list 
 
@@ -40,7 +40,7 @@ by slicing the list
         N = 3
         print(ls[:N])
 
-* How do you print every Nth element of a list?
+* **How do you print every Nth element of a list?**
 
 by slicing the list 
 
@@ -49,7 +49,7 @@ by slicing the list
         print(ls[::N])
 
 
-* How do you print the reverse list?
+* **How do you print the reverse list?**
 
 by slicing the list 
 
@@ -58,34 +58,34 @@ by slicing the list
 
         print(ls[::-1])
 
-* Give an example of a list comprehension.
+* **Give an example of a list comprehension.**
 
         [x**2 for x in range(10)]
         [x for x in range(10) if x % 2 == 0]
         [(x,y) for x in range(5) for y in range(5) if x+y<3]
 
-* Give an example of cell and line magic commands in Jupyter.
+* **Give an example of cell and line magic commands in Jupyter.**
 
 firstly need to do %lsmagic
 
 %timeit, %whos
 
-* Write a "hello world" function in python (syntax errors are not ok in hello world even on paper).
+* **Write a "hello world" function in python (syntax errors are not ok in hello world even on paper).**
 
        def hello_world():
            print("Hello, world!")
        
         hello_world()
 
-* What are keyword function arguments in python and what is their advantage?
+* **What are keyword function arguments in python and what is their advantage?**
 
 In Python, keyword function arguments allow you to pass arguments to a function using the syntax **parameter_name=value** instead of relying on the order of arguments.
 
-* Why shouldn't you do from numpy import *?
+* **Why shouldn't you do from numpy import *?**
 
 Importing all symbols from a module can introduce performance overhead. It forces the interpreter to load and parse all the symbols, even if you don't use them in your code. This can increase the memory usage and impact the overall execution speed of your program.
 
-* What is the advantage of using numpy arrays over lists? What are the dangers?
+* **What is the advantage of using numpy arrays over lists? What are the dangers?**
 
 Performance: NumPy arrays are optimized for performance.
 
@@ -95,11 +95,11 @@ NumPy arrays provide a wide range of built-in functions and methods on arrays.
 
 If you assign this to something, this acts like a "reference" instead of copy
 
-* What's the most widely used package for plotting in python?
+* **What's the most widely used package for plotting in python?**
 
 matplotlib
 
-* What's the purpose of __str__ method in a python class?
+* **What's the purpose of __str__ method in a python class?**
 
 The __str__ method in a Python class is used to define a string representation of an object. It allows you to define how the object should be represented as a string when you explicitly convert it or print it.
 
@@ -114,15 +114,15 @@ The __str__ method in a Python class is used to define a string representation o
            # Create a Person object
             person = Person("Alice", 25)
 
-* What package can you use in python for symbolic calculations?
+* **What package can you use in python for symbolic calculations?**
 
 SumPy
 
-* What are decorators? Write an example (minor syntax errors are ok here)
+* **What are decorators? Write an example (minor syntax errors are ok here)**
 
-* Name two ways of calling c++ code from python.
+* **Name two ways of calling c++ code from python.**
 
-* What is pandas? Name at least 5 functions from that package.
+* **What is pandas? Name at least 5 functions from that package.**
 
 Pandas is an Python package that is widely used for data analysis and machine learning.
 
