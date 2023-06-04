@@ -131,7 +131,7 @@ type that allows the compiler to automatically deduce the type of a variable bas
 
 * What is function overloading?
 
-We can write several functions with the same name if them input different types 
+We can write several functions with the same name if them takes for input different types 
 
 * What is a recursive function?
 
@@ -139,11 +139,11 @@ This is a function that calls itself
 
 * What is the role of a constructor in a class?
 
-to initialize class member variables
+to initialize class member variables or set default values to class members
 
 * How can we change private member variables of a class?
 
-we can write a function set() which allow to change it     
+we can write a function set() in within class which allow to change it     
 
 
 ## Snippet 2
