@@ -117,7 +117,7 @@ is a feature of OOP when a pointer to a derived class is type-compatible with a 
 
 if you do not override a function a base will be called
 
-If the destructor is not virtual, and a derived class object is destroyed through a base class pointer without a virtual destructor, it can lead to undefined behavior. In this case, the base class destructor will be called but not the derived class destructor, potentially causing memory leaks or incorrect destruction.
+then derived class object is destroyed through a base class pointer without a virtual destructor, it can lead to undefined behaviour
 
 
 ## Snippets 6
