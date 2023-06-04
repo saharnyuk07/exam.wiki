@@ -107,7 +107,7 @@ is a member function of a base class that is declared with the virtual keyword. 
 
 * what is an abstract class?
 
-If a class has a pure virtual function (declared with =0), then it's an "abstract class" and you cannot have an object of it. It's used for interface only purposes. Virtual functions must be overriden in derived classes, otherwise they become abstract too.
+If a class has a pure virtual function (declared with =0), then it's an "abstract class" and you cannot have an object of it. Virtual functions must be overriden in derived classes, otherwise they become abstract too.
 
 * explain dynamic (runtime) polymorphism
 
