@@ -1,0 +1,108 @@
+# Python lectures
+
+Questions 
+
+* How do you create markdown cell in Jupyter? (with keyboard commands)
+
+B + M
+
+* How do you delete a cell in Jupyter (with keyboard command)?
+
+DD
+
+* How do you add a cell above the current one in Jupyter (with keyboard command)?
+
+A
+
+* What advantage does conda environment provide over a system-wide installation of python?
+
+
+
+* What does it mean that variables are dynamically typed in python?
+
+In Python, dynamically typed variables refer to variables that can hold values of any data type, and their type can be changed during the execution of the program.
+
+* What's the difference between python and C/C++ integers?
+
+* Explain the difference between lists, sets and tuples in python.
+
+lists can be changed and can have dublicates,set can be changed and can't have dublicates, tuples can't be changed and can have duplicates 
+
+* What does negative index mean when accessing list elements?
+
+In Python, negative indexing allows you to access elements in a list from the end instead of the beginning
+
+* How do you print the first N elements of a list?
+
+by slicing the list 
+
+       ls = [1,2,3,4,5]
+        N = 3
+        print(ls[:N])
+
+* How do you print every Nth element of a list?
+
+by slicing the list 
+
+       ls = [1,2,3,4,5]
+        N = 3
+        print(ls[::N])
+
+
+* How do you print the reverse list?
+
+by slicing the list 
+
+        ls = [1,2,3,4,5]
+        N = 3
+
+        print(ls[::-1])
+
+* Give an example of a list comprehension.
+
+        [x**2 for x in range(10)]
+        [x for x in range(10) if x % 2 == 0]
+        [(x,y) for x in range(5) for y in range(5) if x+y<3]
+
+* Give an example of cell and line magic commands in Jupyter.
+
+firstly need to do %lsmagic
+
+%timeit, %whos
+
+* Write a "hello world" function in python (syntax errors are not ok in hello world even on paper).
+
+       def hello_world():
+           print("Hello, world!")
+       
+        hello_world()
+
+* What are keyword function arguments in python and what is their advantage?
+
+In Python, keyword function arguments allow you to pass arguments to a function using the syntax **parameter_name=value** instead of relying on the order of arguments.
+
+* Why shouldn't you do from numpy import *?
+
+Importing all symbols from a module can introduce performance overhead. It forces the interpreter to load and parse all the symbols, even if you don't use them in your code. This can increase the memory usage and impact the overall execution speed of your program.
+
+* What is the advantage of using numpy arrays over lists? What are the dangers?
+
+Performance: NumPy arrays are optimized for performance.
+
+Memory Efficiency: NumPy arrays are more memory-efficient compared to lists. 
+
+NumPy arrays provide a wide range of built-in functions and methods on arrays.
+
+* What's the most widely used package for plotting in python?
+
+matplotlib
+
+* What's the purpose of __str__ method in a python class?
+
+* What package can you use in python for symbolic calculations?
+
+* What are decorators? Write an example (minor syntax errors are ok here)
+
+* Name two ways of calling c++ code from python.
+
+* What is pandas? Name at least 5 functions from that package.
