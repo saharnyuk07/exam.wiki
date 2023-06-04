@@ -133,6 +133,9 @@ make -f MyMakefile
 it can use private or protected members of this class
 
 * Why should non-class member operators be friends of classes?
+
+to have an access to private member of class
+
 * Which header do you need to include to work with files?
 
 fstream
