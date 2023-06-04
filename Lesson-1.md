@@ -39,7 +39,7 @@ _Integer overflow in C++ occurs when the result of an arithmetic operation on in
 
 * why using namespace std might not be a good idea?
 
-std:: helps to understand from which module you use method
+std:: helps to understand from where you use this method (from iostream)
 
 * which header do you have to include for the access to std::cout?
 
