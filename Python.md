@@ -93,16 +93,44 @@ Memory Efficiency: NumPy arrays are more memory-efficient compared to lists.
 
 NumPy arrays provide a wide range of built-in functions and methods on arrays.
 
+If you assign this to something, this acts like a "reference" instead of copy
+
 * What's the most widely used package for plotting in python?
 
 matplotlib
 
 * What's the purpose of __str__ method in a python class?
 
+The __str__ method in a Python class is used to define a string representation of an object. It allows you to define how the object should be represented as a string when you explicitly convert it or print it.
+
+       class Person:
+           def __init__(self, name, age):
+               self.name = name
+               self.age = age
+
+           def __str__(self):
+               return f"Person(name='{self.name}', age={self.age})"
+
+           # Create a Person object
+            person = Person("Alice", 25)
+
 * What package can you use in python for symbolic calculations?
+
+SumPy
 
 * What are decorators? Write an example (minor syntax errors are ok here)
 
 * Name two ways of calling c++ code from python.
 
 * What is pandas? Name at least 5 functions from that package.
+
+Pandas is an Python package that is widely used for data analysis and machine learning.
+
+       import pandas as pd
+        df = pd.read_csv("some_example.csv")
+        df.describe()
+        df.head()
+        df.info()
+        df.tail()
+        df.dropna()
+        df.reset_index()
