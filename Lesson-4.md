@@ -127,7 +127,7 @@ it may need to reallocate and copy the elements to a larger memory block
 
 * why you shouldn't use a "vector of vectors"?
 
-Complex indexing and the elements of the nested vectors are not guaranteed to be stored in contiguous memory locations
+The elements of the nested vectors are not guaranteed to be stored in contiguous memory locations
 
 ## Snippet 4
 
