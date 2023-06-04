@@ -32,7 +32,7 @@ lists can be changed and can have dublicates,set can be changed and can't have d
 
 * **What does negative index mean when accessing list elements?**
 
-In Python, negative indexing allows you to access elements in a list from the end instead of the beginning
+allows you to access elements in a list from the end 
 
 * **How do you print the first N elements of a list?**
 
