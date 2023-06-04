@@ -185,7 +185,7 @@ Snippet 2
 
 not include in class and no friend 
 
-        std::ostream& operator<<(std::ostream& os, const MyClass& m)
+        friend std::ostream& operator<<(std::ostream& os, const MyClass& m)
 
 Snippet 3:
 
