@@ -142,7 +142,9 @@ Decorators are functions used to modify other functions, that is allowing the us
 
 * **Name two ways of calling c++ code from python.**
 
+Using a C++ library with Python bindings
 
+Using CPython's C API
 
 * **What is pandas? Name at least 5 functions from that package.**
 
