@@ -31,4 +31,4 @@ lambda function
 
 * what does "mutable" keyword do in a lambda function?
 
-The things captured by value are captured at the moment the lambda was created, not when it was called. Also, you can't change them by default. To do that, you need a keyword mutable
+allows you to modify the captured variables inside the lambda 
