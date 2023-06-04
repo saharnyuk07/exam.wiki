@@ -16,7 +16,7 @@ A
 
 * **What advantage does conda environment provide over a system-wide installation of python?**
 
-Conda environments offer greater flexibility, reproducibility, and ease of package management compared to a system-wide installation of Python.
+ease of package management 
 
 * **What does it mean that variables are dynamically typed in python?**
 
