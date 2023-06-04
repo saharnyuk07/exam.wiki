@@ -122,7 +122,7 @@ name of current target
 
 * What does $^ mean in a Makefile?
 
-name of all the prerequisites
+name of all the DEPENDENCIES
  
 * How to use make with a makefile that is not named Makefile?
 
