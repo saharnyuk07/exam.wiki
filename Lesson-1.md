@@ -46,7 +46,7 @@ std:: helps to understand from where you use this method (from iostream)
    _iostream_
 * what would be the simplest "legal" program in c++?
 
-     _int main() {_
+     _int main() {_ return 0;
             _};_
 * what is the difference in c++ between struct and class?
 
