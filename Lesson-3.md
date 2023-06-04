@@ -100,7 +100,10 @@ define variables use for accessing the files: **std::ofstream** for output and *
 
 g++ -c hello.x hello.o
 
-* Why can't you just have eveything in one file?
+* Why can't you just have everything in one file?
+
+can allow to reuse existing functions/class use in another project, readability of your code, compilation efficiency
+
 * What is the purpose of a "header guard"?
 
 To avoid multiple inclusions in header file 
