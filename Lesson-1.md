@@ -53,7 +53,7 @@ std:: helps to understand from where you use this method (from iostream)
 _in class by default all it's member are private_
 * what does break statement do in a loop?
 
-_ the break statement is used to terminate the execution of a loop prematurely_
+_ the break statement is used to stop doing a loop prematurely_
 * what does continue statement do in a loop?
 
 _the continue statement is used to skip the remaining code within a loop iteration and move on to the next iteration_
