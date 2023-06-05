@@ -75,7 +75,7 @@ Outside class
 
 ## Working with files
 
-include the header <fstream>
+include the header fstream
 
 define variables use for accessing the files: **std::ofstream** for output and **std::ifstream** for input
 
