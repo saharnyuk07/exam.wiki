@@ -85,7 +85,7 @@ In Python, keyword function arguments allow you to pass arguments to a function 
 
 * **Why shouldn't you do from numpy import *?**
 
-Importing all symbols from a module can introduce performance overhead. It forces the interpreter to load and parse all the symbols, even if you don't use them in your code. This can increase the memory usage and impact the overall execution speed of your program.
+Importing all symbols from a module increase the memory usage and impact to execution speed of your program.
 
 * **What is the advantage of using numpy arrays over lists? What are the dangers?**
 
