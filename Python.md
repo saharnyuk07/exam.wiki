@@ -103,7 +103,7 @@ matplotlib
 
 * **What's the purpose of __str__ method in a python class?**
 
-The __str__ method in a Python class is used to define a string representation of an object. It allows you to define how the object should be represented as a string when you explicitly convert it or print it.
+The __str__ method allows you to define how the object should be represented as a string when you explicitly convert it or print it.
 
        class Person:
            def __init__(self, name, age):
