@@ -27,7 +27,7 @@ lambda function
 
 * what's the general structure of a lambda function?
 
-[CAPTURES](PARAMETERS)->RETURN_TYPE{WHAT THE FUNCTION DOES}();
+[CAPTURES] (PARAMETERS) ->RETURN_TYPE {WHAT THE FUNCTION DOES}();
 
 * what does "mutable" keyword do in a lambda function?
 
