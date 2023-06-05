@@ -227,6 +227,6 @@ Snippet 4:
           }
 
 **Answer**
-You can't initialize reference without value in which it will be point
+You can't declare reference without value in which it will be point
 
        int& y = x;
