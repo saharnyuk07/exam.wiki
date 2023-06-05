@@ -40,9 +40,10 @@ In addition to templating functions/classes on types, we can also template them 
 # Template specialization:
 
 Template specialization is a feature in C++ that allows you to provide custom implementations for specific template arguments. It allows you to define different behavior for a template when a particular set of template arguments is used.
-#include <typeinfo>
-
-template <typename T>
+             
+             #include <typeinfo>
+             
+              template <typename T>
              void CMyClass<T>::Function(){
                 if constexpr(std::is_same_v<int,T>){
                     std::cout<<"we are dealing with int"<<std::endl;
